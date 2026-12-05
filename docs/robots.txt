@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/sitemap.xml
