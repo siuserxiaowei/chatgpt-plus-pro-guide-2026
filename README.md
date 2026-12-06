@@ -2,7 +2,7 @@
 
 [![在线静态图文版](https://img.shields.io/badge/在线图文指南-GitHub_Pages-059669?style=for-the-badge)](https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/)
 [![官网入口](https://img.shields.io/badge/PayForGPT-官网直达-10b981?style=for-the-badge)](https://payforgpt.com/)
-[![更新日期](https://img.shields.io/badge/Last_Verified-2026--12--05-0f172a?style=for-the-badge)](#)
+[![更新日期](https://img.shields.io/badge/Last_Verified-2026--12--06-0f172a?style=for-the-badge)](#)
 
 > **面向人群**：中国大陆开发者、科研与高校师生、港澳（HK/MO）ChatGPT/Codex 用户，以及需要**国内正规数电普票/6% 专票报销**的企业研发团队。  
 > **在线阅读与一键复制工具版**：[https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/](https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/)
@@ -23,7 +23,7 @@
 
 ## 1. 2026 年 12 月 ChatGPT 全档位对比
 
-2026 年底 OpenAI 的个人与高频编程订阅档位已细分为 5 档。下单前建议结合自身日常对话频次、Codex CLI 并发强度与报销需求选择对应档位（价格以 [PayForGPT 官网](https://payforgpt.com/) 实时页面为准）：
+2026 年底 OpenAI 的个人与高频编程订阅档位已细分为 5 档。下单前建议结合自身日常对话频次、Codex CLI 并发强度与报销需求选择对应档位（价格与在售规格以 [ChatGPT 充值与代充（PayForGPT 官网）](https://payforgpt.com/) 实时页面为准）：
 
 | 套餐档位 | 参考月价（RMB） | 开通方式 | Codex / 推理配额特征 | 适合人群 |
 | :--- | :---: | :--- | :--- | :--- |
@@ -135,8 +135,9 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 - **免费实用工具集（无需登录即可使用）**：
   - 开通前账号状态与风险排查：[账号开通前自检工具 (`account-precheck`)](https://payforgpt.com/tools/account-precheck)
   - 5 小时 / 周配额北京时间换算：[配额重置追踪器 (`quota-reset-tracker`)](https://payforgpt.com/tools/quota-reset-tracker)
-  - 发票类目与报销材料模板：[国内数电开票中心 (`/invoices`)](https://payforgpt.com/invoices)
+  - 发票类目与报销材料模板：[ChatGPT 国内开票中心（普票 0 加点 / 6% 专票）](https://payforgpt.com/invoices)
   - 5 席起对公采购与 6% 专票：[企业采购入口 (`/qiye-caigou`)](https://payforgpt.com/qiye-caigou)
+  - 独立第三方服务与合规边界：[关于 PayForGPT (`/about`)](https://payforgpt.com/about)
 
 ---
 
@@ -152,7 +153,7 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 **国内普票 0 加点当天开，企业 5 席起支持 6% 增值税专票与对公转账**。详细开票流程与常见财务报销规范见 [https://payforgpt.com/invoices](https://payforgpt.com/invoices)。
 
 ### Q4：可以只买 Codex 积分（Codex Credits）不买 ChatGPT 会员吗？
-目前不单独出售 Codex Credits。建议根据实际每周代码生成量选择 `Plus`（¥160/月）、`Pro 100 (5x)`（¥849/月）或 `Pro 200 (20x)`（¥1499/月）；超重度需求可通过 [Pro 500 专属咨询页](https://payforgpt.com/chatgpt-pro-500-guide) 一对一评估。
+目前不单独出售 Codex Credits。建议根据实际每周代码生成量在 [Codex 充值与 ChatGPT 套餐首页](https://payforgpt.com/) 选择 `Plus`（¥160/月）、`Pro 100 (5x)`（¥849/月）或 `Pro 200 (20x)`（¥1499/月）；超重度需求可通过 [Pro 500 专属咨询页](https://payforgpt.com/chatgpt-pro-500-guide) 一对一评估。
 
 ---
 
