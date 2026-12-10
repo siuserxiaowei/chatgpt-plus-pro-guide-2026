@@ -141,7 +141,7 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
   - 开通前服务边界、临时 Session 处理与售后规则：[PayForGPT 信任与安全说明 (`/trust`)](https://payforgpt.com/trust)
   - Codex 额度与档位选择：[Codex 充值与档位说明 (`/codex`)](https://payforgpt.com/codex)
   - 在售参考价（Go ¥80 / Plus ¥160 / Pro 5x ¥849 / Pro 20x ¥1499，以实时页为准）：[ChatGPT 充值价格表 (`/price`)](https://payforgpt.com/price)
-  - 开票与企业采购专线微信：`TokenBuddy`（3% 小规模/小微企业增值税专用发票）
+  - 开票与企业采购专线微信：`siuserxiaowei`（小伟）（3% 小规模/小微企业增值税专用发票）
 
 ---
 
