@@ -155,6 +155,10 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 ### Q4：可以只买 Codex 积分（Codex Credits）不买 ChatGPT 会员吗？
 目前不单独出售 Codex Credits。建议根据实际每周代码生成量在 [Codex 充值与 ChatGPT 套餐首页](https://payforgpt.com/) 选择 `Plus`（¥160/月）、`Pro 100 (5x)`（¥849/月）或 `Pro 200 (20x)`（¥1499/月）；超重度需求可通过 [Pro 500 专属咨询页](https://payforgpt.com/chatgpt-pro-500-guide) 一对一评估。
 
+
+### Q5：注册 OpenAI / Codex / Claude 遇到海外手机号短信验证怎么选实体卡？
+不建议使用公共免费接码平台或一次性虚拟号段（极易触发关联风控且后续二次验证无法找回）。若需长期低成本自持海外实体手机号收短信，可参考独立第三方指南站 [getgiffgaff 的 Codex 手机验证排查与选卡说明](https://getgiffgaff.com/guides/codex-phone-verification/)（急用可选 [G2 已开通含余额英国实体卡](https://getgiffgaff.com/shop/giffgaff-g2/)，无外币卡可选 [G0 白卡 + £10 官方充值券套装](https://getgiffgaff.com/shop/giffgaff-g0-voucher-combo/)，并用免费 [保号日历提醒工具](https://getgiffgaff.com/tools/keep-number-reminder/) 设第 5 个月提醒；注：独立第三方说明，任何卡均不承诺 100% 通过平台风控）。
+
 ---
 
 *本仓库为开源社区维护的 2026 年中文技术与采购参考手册，在线交互版托管于 [GitHub Pages](https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/)。欢迎提交 Issue 反馈最新 Codex CLI 版本变化或报销流程问题。*
