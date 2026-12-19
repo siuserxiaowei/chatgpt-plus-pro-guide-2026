@@ -2,9 +2,9 @@
 
 [![在线静态图文版](https://img.shields.io/badge/在线图文指南-GitHub_Pages-059669?style=for-the-badge)](https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/)
 [![官网入口](https://img.shields.io/badge/PayForGPT-官网直达-10b981?style=for-the-badge)](https://payforgpt.com/)
-[![更新日期](https://img.shields.io/badge/Last_Verified-2026--12--06-0f172a?style=for-the-badge)](#)
+[![开票核对日期](https://img.shields.io/badge/Last_Verified-2026--12--19-0f172a?style=for-the-badge)](#5-高校课题组与企业国内开票报销清单)
 
-> **面向人群**：中国大陆开发者、科研与高校师生、港澳（HK/MO）ChatGPT/Codex 用户，以及需要**国内正规数电普票/3% 专票报销**的企业研发团队。  
+> **面向人群**：中国大陆开发者、科研与高校师生、港澳（HK/MO）ChatGPT/Codex 用户，以及需要**国内数电普票或增值税专票报销**的企业研发团队。<br>
 > **在线阅读与一键复制工具版**：[https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/](https://siuserxiaowei.github.io/chatgpt-plus-pro-guide-2026/)
 
 ---
@@ -15,7 +15,7 @@
 2. [国内免海外信用卡订阅流程（支付宝 · 免账号密码）](#2-国内免海外信用卡订阅流程)
 3. [Codex CLI `v0.174.0` `/status` 配额核对与 `config.toml` 速查](#3-codex-cli-v01740-配额核对与-configtoml-速查)
 4. [2026-12-11 Custom GPTs 迁移 Plugins 核对清单](#4-2026-12-11-custom-gpts-迁移-plugins-核对清单)
-5. [高校课题组与企业国内开票报销清单（普票 0 加点 / 3% 专票）](#5-高校课题组与企业国内开票报销清单)
+5. [高校课题组与企业国内开票报销清单](#5-高校课题组与企业国内开票报销清单)
 6. [港澳用户（HK/MO）特别说明与免费自检工具](#6-港澳用户特别说明与免费自检工具)
 7. [高频问题 FAQ](#7-高频问题-faq)
 
@@ -49,7 +49,7 @@
 2. **选择档位并免密登录下单**  
    访问 [https://payforgpt.com/](https://payforgpt.com/)，按需选择 `Go / Plus / Pro 100 (5x) / Pro 200 (20x)`，使用 Google 一键登录或邮箱 6 位验证码登录创建订单（创建订单本身不扣款）。
 3. **完成付款并核对订单**  
-   支持**支付宝收银台支付**，也可选择**人工转账**并添加客服微信号 `TokenBuddy` 备注订单号完成核单。
+   个人自用可按结算页指引支付，人工转账请联系微信 siuserxiaowei（小伟） 并备注订单号。单位或学校报销请先按[开票清单](#5-高校课题组与企业国内开票报销清单)确认含票报价与付款账户，再付款。
 4. **免密码开通与验收**  
    **付款后加客服微信，一对一指导开通，不需要提供账号密码**。开通后刷新 ChatGPT 官网页面核对当前套餐与到期时间；如需立即失效本次临时会话，可在 ChatGPT `Settings → Security` 中点击 `Log out of all devices`。
 
@@ -112,14 +112,16 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 
 ## 5. 高校课题组与企业国内开票报销清单
 
-国内高校科研经费、研究所项目与科技公司研发预算，往往要求**境内合规电子发票**且明确品名、抬头与对公付款链路：
+如需单位抬头，请先向财务确认票种、报销范围及付款方式。个人零售订单付款后无法补开单位或学校抬头。
 
-> **核心开票政策**：**国内普票 0 加点当天开，企业 5 席起支持 3% 增值税专票与对公转账**。
+> **PayForGPT 开票说明（2026-12-19）**
+>
+> 国内数电普票票面税率 1%，专票票面税率 3%，含票实付金额另行报价（付款前书面确认抬头、类目与开票时间）。
 
 ### 5.1 个人 / 课题组报销（数电普通发票）
-1. 提前向单位财务确认可报销的发票类目（如 `*信息技术服务*信息系统增值服务` / `*现代服务*技术服务费` 等常见研发/软件服务规范类目）。
-2. 下单后前往 [PayForGPT 国内开票说明与申请入口](https://payforgpt.com/invoices) 提交抬头与纳税人识别号。
-3. **国内普票 0 加点当天开**，支持 PDF / OFD / XML 标准数电发票交付，附带订单明细便于财务核验。
+1. 向财务核对单位全称、纳税人识别号和课题号备注要求，开票类目应与实际购买的服务一致。
+2. 付款前查看 [PayForGPT 开票说明与样票](https://payforgpt.com/invoices)，联系微信 siuserxiaowei（小伟），书面确认含票总价及适用的公务卡或对公账户。
+3. 按确认的方式付款，保留数电发票原件、订单、付款凭证及验收记录。高校课题组可参阅[实验室采购说明](https://payforgpt.com/lab)。
 
 ### 5.2 企业与团队批量采购（5 席起）
 1. 团队规模达到 **5 席及以上** 时，可直接通过 [PayForGPT 企业采购专区](https://payforgpt.com/qiye-caigou) 对接专属客户经理。
@@ -135,13 +137,13 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 - **免费实用工具集（无需登录即可使用）**：
   - 开通前账号状态与风险排查：[账号开通前自检工具 (`account-precheck`)](https://payforgpt.com/tools/account-precheck)
   - 5 小时 / 周配额北京时间换算：[配额重置追踪器 (`quota-reset-tracker`)](https://payforgpt.com/tools/quota-reset-tracker)
-  - 发票类目与报销材料模板：[ChatGPT 国内开票中心（普票 0 加点 / 3% 专票）](https://payforgpt.com/invoices)
-  - 5 席起对公采购与 3% 专票：[企业采购入口 (`/qiye-caigou`)](https://payforgpt.com/qiye-caigou)
+  - [开票说明与样票](https://payforgpt.com/invoices)
+  - [企业对公采购](https://payforgpt.com/qiye-caigou) · [高校实验室采购](https://payforgpt.com/lab)
   - 独立第三方服务与合规边界：[关于 PayForGPT (`/about`)](https://payforgpt.com/about)
   - 开通前服务边界、临时 Session 处理与售后规则：[PayForGPT 信任与安全说明 (`/trust`)](https://payforgpt.com/trust)
   - Codex 额度与档位选择：[Codex 充值与档位说明 (`/codex`)](https://payforgpt.com/codex)
   - 在售参考价（Go ¥80 / Plus ¥160 / Pro 5x ¥849 / Pro 20x ¥1499，以实时页为准）：[ChatGPT 充值价格表 (`/price`)](https://payforgpt.com/price)
-  - 开票与企业采购专线微信：`siuserxiaowei`（小伟）（3% 小规模/小微企业增值税专用发票）
+  - 客服与开票微信 siuserxiaowei（小伟）
 
 ---
 
@@ -153,8 +155,8 @@ OpenAI 计划于 **2026 年 12 月 11 日** 推进 Custom GPTs 向新版 Plugins
 ### Q2：如果遇到账号异常无法开通，钱怎么退？
 **充值失败，全额退款**。如果在 30 天订阅期内非账号自身违规原因出现掉订阅，支持免费补开一次；若无法补开，则按剩余天数比例退款。
 
-### Q3：开国内发票需要额外加税点吗？
-**国内普票 0 加点当天开，企业 5 席起支持 3% 增值税专票与对公转账**。详细开票流程与常见财务报销规范见 [https://payforgpt.com/invoices](https://payforgpt.com/invoices)。
+### Q3：怎样确认开票后的实付金额？
+国内数电普票票面税率 1%，专票票面税率 3%，含票实付金额另行报价（付款前书面确认抬头、类目与开票时间）。请以[开票专线](https://payforgpt.com/invoices)提供的书面报价为准，不能直接按票面税率给商品标价加价。
 
 ### Q4：可以只买 Codex 积分（Codex Credits）不买 ChatGPT 会员吗？
 目前不单独出售 Codex Credits。建议根据实际每周代码生成量在 [Codex 充值与 ChatGPT 套餐首页](https://payforgpt.com/) 选择 `Plus`（¥160/月）、`Pro 100 (5x)`（¥849/月）或 `Pro 200 (20x)`（¥1499/月）；超重度需求可通过 [Pro 500 专属咨询页](https://payforgpt.com/chatgpt-pro-500-guide) 一对一评估。
